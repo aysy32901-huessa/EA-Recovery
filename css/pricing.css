@@ -1,0 +1,231 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #000; /* أسود */
+  color: #0ff; /* Neon أزرق للنصوص */
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111;
+  padding: 20px 40px;
+  border-bottom: 2px solid #0ff;
+}
+
+nav .logo {
+  color: #0ff;
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-shadow: 0 0 10px #0ff;
+}
+
+nav .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav .nav-links a {
+  text-decoration: none;
+  color: #0ff;
+  font-size: 1.3rem;
+  position: relative;
+  transition: 0.3s;
+}
+
+nav .nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0%;
+  height: 2px;
+  background-color: #0ff;
+  transition: 0.3s;
+}
+
+nav .nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Header */
+.plans-header {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #000;
+  color: #0ff;
+  text-shadow: 0 0 10px #0ff;
+}
+
+.plans-header h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.plans-header p {
+  font-size: 1.3rem;
+}
+
+/* Plans Section */
+#pricing {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 50px auto;
+}
+
+/* Plan Card */
+.plan-card {
+  background-color: #000;
+  border: 2px solid #0ff;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  color: #0ff;
+  box-shadow: 0 0 10px #0ff;
+  transition: 0.3s;
+}
+
+.plan-card:hover {
+  box-shadow: 0 0 20px #0ff, 0 0 40px #0ff;
+}
+
+/* Prices */
+.plan-price {
+  background-color: #111;
+  border: 1px solid #0ff;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+/* Features */
+.plan-features {
+  background-color: #111;
+  border: 1px solid #0ff;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.plan-features ul {
+  list-style: none;
+}
+
+.plan-features ul li {
+  margin: 8px 0;
+  color: #aaa;
+}
+
+/* Payment Method */
+.plan-payment {
+  background-color: #111;
+  border: 1px solid #0ff;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.plan-payment select {
+  width: 100%;
+  padding: 10px;
+  background-color: #000;
+  color: #0ff;
+  border: 1px solid #0ff;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.plan-payment select:hover {
+  box-shadow: 0 0 10px #0ff;
+}
+
+/* Subscribe Button */
+.subscribe-btn {
+  padding: 12px 25px;
+  background-color: #00ffff;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.subscribe-btn:hover {
+  background-color: #0ff;
+  box-shadow: 0 0 20px #0ff, 0 0 40px #0ff;
+}
+
+/* Footer */
+footer {
+  background-color: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 40px 20px;
+  border-top: 2px solid #0ff;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-bottom: 20px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #00ffff;
+  font-weight: bold;
+  font-size: 1.1rem;
+  position: relative;
+  transition: 0.3s;
+}
+
+.footer-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0%;
+  height: 3px;
+  background-color: #0ff;
+  transition: 0.3s;
+  border-radius: 2px;
+}
+
+.footer-links a:hover::after {
+  width: 100%;
+}
+
+.footer-social a {
+  display: inline-block;
+  margin: 0 12px;
+  font-size: 1.8rem;
+  color: #00ffff;
+  transition: transform 0.3s, text-shadow 0.3s;
+}
+
+.footer-social a:hover {
+  transform: scale(1.3);
+  text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff;
+}
+
+footer p {
+  font-size: 0.9rem;
+  color: #aaa;
+}

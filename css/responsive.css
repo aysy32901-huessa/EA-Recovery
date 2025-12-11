@@ -1,0 +1,148 @@
+/* =================== Responsive Project-wide =================== */
+
+/* أجهزة الموبايل (حتى 600px) */
+@media (max-width: 600px) {
+
+  /* Navbar */
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 20px;
+  }
+
+  nav .logo {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+
+  nav .nav-links {
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+  }
+
+  nav .nav-links a {
+    font-size: 1.1rem;
+  }
+
+  /* Header */
+  .plans-header, .contact-header {
+    padding: 40px 15px;
+  }
+
+  .plans-header h1, .contact-header h1 {
+    font-size: 2rem;
+  }
+
+  .plans-header p, .contact-header p {
+    font-size: 1rem;
+  }
+
+  /* كروت الخطط والخدمات */
+  .plans, .services-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin: 30px 10px;
+  }
+
+  .plan-card, .service-card {
+    padding: 15px;
+  }
+
+  .plan-price, .plan-features, .plan-payment {
+    padding: 10px;
+  }
+
+  /* فورم اتصل بنا */
+  .contact-form-section form {
+    padding: 15px;
+  }
+
+  .input-group input, .input-group textarea, .plan-payment select {
+    font-size: 0.9rem;
+  }
+
+  .plan-card button, .contact-form-section button {
+    font-size: 1rem;
+    padding: 10px 20px;
+  }
+
+  /* Footer */
+  .footer-links {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .footer-links a {
+    font-size: 1rem;
+  }
+
+  .footer-social a {
+    font-size: 1.5rem;
+    margin: 0 8px;
+  }
+}
+
+/* أجهزة التابلت (601px – 900px) */
+@media (min-width: 601px) and (max-width: 900px) {
+
+  nav {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 30px;
+  }
+
+  nav .nav-links {
+    gap: 20px;
+  }
+
+  nav .nav-links a {
+    font-size: 1.2rem;
+  }
+
+  .plans-header, .contact-header {
+    padding: 50px 20px;
+  }
+
+  .plans-header h1, .contact-header h1 {
+    font-size: 2.5rem;
+  }
+
+  .plans, .services-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .plan-card, .service-card {
+    padding: 18px;
+  }
+
+  .plan-card button, .contact-form-section button {
+    font-size: 1.1rem;
+    padding: 12px 25px;
+  }
+
+  .footer-links a {
+    font-size: 1.05rem;
+  }
+
+  .footer-social a {
+    font-size: 1.6rem;
+  }
+}
+
+/* شاشات كبيرة (أكبر من 900px) */
+@media (min-width: 901px) {
+  .plans, .services-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .plan-card, .service-card {
+    padding: 20px;
+  }
+
+  .plan-card button, .contact-form-section button {
+    font-size: 1.2rem;
+    padding: 12px 25px;
+  }
+}

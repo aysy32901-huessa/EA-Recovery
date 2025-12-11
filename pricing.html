@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الخطط - EA Recovery</title>
+  <link rel="stylesheet" href="css/pricing.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">EA</div>
+    <ul class="nav-links">
+      <li><a href="services.html">التقنيات</a></li>
+      <li><a href="breaking.html">الخطط</a></li>
+      <li><a href="recovered.html">استرجاع</a></li>
+      <li><a href="about.html">من نحن</a></li>
+      <li><a href="contact.html">اتصل بنا</a></li>
+    </ul>
+  </nav>
+
+  <!-- Header -->
+  <header class="plans-header">
+    <h1>خطط وأسعار EA Recovery</h1>
+    <p>اختر الخطة المناسبة لك وابدأ استرجاع جهازك فورًا</p>
+  </header>
+<section id="pricing">
+  <!-- أسبوعية -->
+  <div class="plan-card">
+    <h3>الخطة الأسبوعية</h3>
+    <div class="plan-price">
+      <p>Android: 250 جنيه</p>
+      <p>iPhone: 500 جنيه</p>
+    </div>
+    <div class="plan-features">
+      <ul>
+        <li>استرجاع جهاز واحد</li>
+        <li>دعم أساسي</li>
+        <li>رفع الصور والفيديوهات</li>
+      </ul>
+    </div>
+    <div class="plan-payment">
+      <label>اختر طريقة الدفع:</label>
+      <select class="payment-method">
+        <option value="vodafone">فودافون كاش - 01029684307</option>
+        <option value="paypal">PayPal</option>
+      </select>
+    </div>
+    <button class="subscribe-btn">اشترك الآن</button>
+  </div>
+
+  <!-- شهرية -->
+  <div class="plan-card">
+    <h3>الخطة الشهرية</h3>
+    <div class="plan-price">
+      <p>Android: 250 جنيه</p>
+      <p>iPhone: 500 جنيه</p>
+    </div>
+    <div class="plan-features">
+      <ul>
+        <li>استرجاع أجهزة متعددة</li>
+        <li>دعم متقدم 24/7</li>
+        <li>رفع الصور والفيديوهات بلا حدود</li>
+        <li>تقارير أسبوعية عن الأجهزة المفقودة</li>
+      </ul>
+    </div>
+    <div class="plan-payment">
+      <label>اختر طريقة الدفع:</label>
+      <select class="payment-method">
+        <option value="vodafone">فودافون كاش - 01029684307</option>
+        <option value="paypal">PayPal</option>
+      </select>
+    </div>
+    <button class="subscribe-btn">اشترك الآن</button>
+  </div>
+
+  <!-- سنوية -->
+  <div class="plan-card">
+    <h3>الخطة السنوية</h3>
+    <div class="plan-price">
+      <p>Android: 250 جنيه</p>
+      <p>iPhone: 500 جنيه</p>
+    </div>
+    <div class="plan-features">
+      <ul>
+        <li>كل مميزات الخطط السابقة</li>
+        <li>أولوية الاسترجاع</li>
+        <li>تحليلات وتقارير مفصلة</li>
+        <li>دعم VIP مباشر على WhatsApp</li>
+      </ul>
+    </div>
+    <div class="plan-payment">
+      <label>اختر طريقة الدفع:</label>
+      <select class="payment-method">
+        <option value="vodafone">فودافون كاش - 01029684307</option>
+        <option value="paypal">PayPal</option>
+      </select>
+    </div>
+    <button class="subscribe-btn">اشترك الآن</button>
+  </div>
+</section>
+>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-links">
+        <a href="services.html">التقنيات</a>
+        <a href="breaking.html">الخطط</a>
+        <a href="recovered.html">استرجاع</a>
+        <a href="about.html">من نحن</a>
+        <a href="contact.html">اتصل بنا</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/essa.ahmad" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/essa.ahmad" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://t.me/essa.ahmad" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+        <a href="https://github.com/essa.ahmad" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://twitter.com/essa.ahmad" target="_blank"><i class="fab fa-twitter"></i></a>
+      </div>
+      <p>© 2025 EA Recovery. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+  
+<script>
+  // نجيب كل الزرار
+  const buttons = document.querySelectorAll('.subscribe-btn');
+
+  buttons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      // نجيب الـ select اللي جنب نفس الزرار
+      const select = btn.previousElementSibling.querySelector('.payment-method');
+      const method = select.value;
+
+      if (method === 'vodafone') {
+        alert('حسناً! استخدم الرقم 01029684307 لتحويل فودافون كاش.');
+      } else if (method === 'paypal') {
+        window.location.href = 'https://www.paypal.com/paypalme/YourEmailHere';
+      }
+    });
+  });
+</script>
+
+
+</body>
+</html>

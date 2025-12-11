@@ -1,0 +1,102 @@
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #000;
+  color: #0ff;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111;
+  padding: 20px 40px;
+  border-bottom: 2px solid #0ff;
+}
+
+nav .logo {
+  color: #0ff;
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-shadow: 0 0 10px #0ff;
+}
+
+nav .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav .nav-links a {
+  text-decoration: none;
+  color: #0ff;
+  font-size: 1.3rem;
+  position: relative;
+}
+
+nav .nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0%;
+  height: 2px;
+  background-color: #0ff;
+  transition: 0.3s;
+}
+
+nav .nav-links a:hover::after {
+  width: 100%;
+}
+
+.recover-header {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+#recover-section {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #111;
+  border: 2px solid #0ff;
+  border-radius: 15px;
+}
+
+#recover-section input,
+#recover-section textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  background-color: #000;
+  color: #0ff;
+  border: 1px solid #0ff;
+  border-radius: 8px;
+  outline: none;
+}
+
+#recover-section button {
+  width: 100%;
+  padding: 12px;
+  background-color: #00ffff;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#recover-section button:hover {
+  background-color: #0ff;
+  box-shadow: 0 0 20px #0ff, 0 0 40px #0ff;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  border-top: 2px solid #0ff;
+  color: #aaa;
+}

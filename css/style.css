@@ -1,0 +1,235 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #000; /* أسود */
+  color: #fff; /* أبيض */
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #111;
+  border-bottom: 2px solid #00ffff;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+  letter-spacing: 5px;
+}
+
+/* Navbar */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 40px; /* زيادة المسافة بين الروابط */
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #00ffff; /* Neon Blue */
+  font-size: 1.3rem; /* تكبير الخط */
+  font-weight: bold;
+  padding: 5px 0;
+  position: relative; /* ضروري للـ pseudo-element */
+  transition: 0.3s;
+}
+
+nav ul li a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 4px;
+  background: linear-gradient(90deg, #0ff, #00ffff, #0ff);
+  box-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff;
+  transition: width 0.4s ease-in-out, background 0.4s ease-in-out;
+  border-radius: 2px;
+}
+
+nav ul li a:hover::after,
+nav ul li a:active::after {
+  width: 100%;
+  animation: neon-glow-hover 1s infinite alternate;
+}
+
+@keyframes neon-glow-hover {
+  0% { box-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff; }
+  50% { box-shadow: 0 0 10px #0ff, 0 0 20px #00ffff, 0 0 30px #0ff; }
+  100% { box-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff; }
+}
+
+
+
+/* Hero Section */
+#hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px 50px;
+  background: linear-gradient(135deg, #000, #111);
+}
+
+#hero h1 {
+  font-size: 3rem;
+  color: #00ffff;
+}
+
+.btn {
+  padding: 15px 30px;
+  background-color: #00ffff;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #0ff;
+  box-shadow: 0 0 20px #0ff;
+}
+
+/* Features */
+#features {
+  display: flex;
+  justify-content: space-around;
+  padding: 50px;
+  gap: 20px;
+}
+
+.feature-card {
+  background-color: #111;
+  padding: 30px;
+  border: 2px solid #00ffff;
+  border-radius: 15px;
+  text-align: center;
+  flex: 1;
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  box-shadow: 0 0 20px #0ff;
+}
+
+
+
+.logo {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #fff;
+  letter-spacing: 5px;
+  position: relative;
+  text-shadow:
+    0 0 5px #00ffff,
+    0 0 10px #00ffff,
+    0 0 20px #00ffff,
+    0 0 40px #0ff;
+  animation: neon-glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes neon-glow {
+  0% { text-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #0ff; }
+  50% { text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 30px #00ffff, 0 0 50px #0ff; }
+  100% { text-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #0ff; }
+}
+
+footer {
+  background-color: #111;
+  color: #fff;
+  padding: 40px 20px;
+  text-align: center;
+  border-top: 2px solid #00ffff;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-bottom: 20px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #00ffff;
+  font-weight: bold;
+  font-size: 1.1rem;
+  position: relative;
+  transition: 0.3s;
+}
+
+.footer-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0%;
+  height: 3px;
+  background-color: #0ff;
+  transition: 0.3s;
+  border-radius: 2px;
+}
+
+.footer-links a:hover::after {
+  width: 100%;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 35px; /* زيادة المسافة بين الروابط */
+  margin-bottom: 25px;
+}
+
+.footer-social {
+  margin-bottom: 25px;
+}
+
+.footer-social a {
+  display: inline-block;
+  margin: 0 12px;
+  font-size: 1.8rem;
+  color: #00ffff;
+  transition: transform 0.3s, text-shadow 0.3s;
+  animation: neon-pulse 2s infinite alternate;
+}
+
+/* Animation لكل أيقونة بالتأخير المختلف */
+.footer-social a:nth-child(1) { animation-delay: 0s; }
+.footer-social a:nth-child(2) { animation-delay: 0.3s; }
+.footer-social a:nth-child(3) { animation-delay: 0.6s; }
+.footer-social a:nth-child(4) { animation-delay: 0.9s; }
+.footer-social a:nth-child(5) { animation-delay: 1.2s; }
+.footer-social a:nth-child(6) { animation-delay: 1.5s; }
+
+@keyframes neon-pulse {
+  0% { text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff; }
+  50% { text-shadow: 0 0 10px #0ff, 0 0 20px #00ffff, 0 0 30px #0ff; }
+  100% { text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff; }
+}
+
+.footer-social a:hover {
+  transform: scale(1.4);
+  text-shadow: 0 0 15px #0ff, 0 0 25px #0ff, 0 0 40px #0ff;
+}
+
+
+footer p {
+  font-size: 0.9rem;
+  color: #aaa;
+  text-shadow: 0 0 2px #0ff;
+}
+ 
+
