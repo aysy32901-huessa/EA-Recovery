@@ -1,8 +1,14 @@
+/* RESET مهم */
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   font-family: 'Arial', sans-serif;
-  background-color: #000; /* أسود */
-  color: #fff; /* أبيض */
+  background-color: #000;
+  color: #fff;
+  overflow-x: hidden; /* منع الحركة يمين وشمال */
 }
 
 /* Header */
@@ -10,35 +16,45 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px 50px;
+  padding: 20px; /* كان 50px */
   background-color: #111;
   border-bottom: 2px solid #00ffff;
 }
 
 .logo {
-  font-size: 2rem;
+  font-size: clamp(1.5rem, 5vw, 2.5rem); /* مرن */
   font-weight: bold;
   color: #fff;
   letter-spacing: 5px;
+  position: relative;
+  text-shadow:
+    0 0 5px #00ffff,
+    0 0 10px #00ffff,
+    0 0 20px #00ffff,
+    0 0 40px #0ff;
+  animation: neon-glow 1.5s ease-in-out infinite alternate;
 }
 
 /* Navbar */
 nav ul {
   list-style: none;
   display: flex;
-  gap: 40px; /* زيادة المسافة بين الروابط */
+  gap: 20px; /* كان 40px */
+  padding: 0;
+  margin: 0;
 }
 
 nav ul li a {
   text-decoration: none;
-  color: #00ffff; /* Neon Blue */
-  font-size: 1.3rem; /* تكبير الخط */
+  color: #00ffff;
+  font-size: 1.1rem; /* كان 1.3rem */
   font-weight: bold;
   padding: 5px 0;
-  position: relative; /* ضروري للـ pseudo-element */
+  position: relative;
   transition: 0.3s;
 }
 
+/* underline neon */
 nav ul li a::after {
   content: '';
   position: absolute;
@@ -48,7 +64,7 @@ nav ul li a::after {
   height: 4px;
   background: linear-gradient(90deg, #0ff, #00ffff, #0ff);
   box-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff;
-  transition: width 0.4s ease-in-out, background 0.4s ease-in-out;
+  transition: width 0.4s ease-in-out;
   border-radius: 2px;
 }
 
@@ -64,19 +80,17 @@ nav ul li a:active::after {
   100% { box-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff; }
 }
 
-
-
 /* Hero Section */
 #hero {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 100px 50px;
+  padding: 60px 20px; /* كان 100px 50px */
   background: linear-gradient(135deg, #000, #111);
 }
 
 #hero h1 {
-  font-size: 3rem;
+  font-size: clamp(1.8rem, 6vw, 3rem);
   color: #00ffff;
 }
 
@@ -99,7 +113,7 @@ nav ul li a:active::after {
 #features {
   display: flex;
   justify-content: space-around;
-  padding: 50px;
+  padding: 30px 20px; /* كان 50px */
   gap: 20px;
 }
 
@@ -117,28 +131,7 @@ nav ul li a:active::after {
   box-shadow: 0 0 20px #0ff;
 }
 
-
-
-.logo {
-  font-size: 2.5rem;
-  font-weight: bold;
-  color: #fff;
-  letter-spacing: 5px;
-  position: relative;
-  text-shadow:
-    0 0 5px #00ffff,
-    0 0 10px #00ffff,
-    0 0 20px #00ffff,
-    0 0 40px #0ff;
-  animation: neon-glow 1.5s ease-in-out infinite alternate;
-}
-
-@keyframes neon-glow {
-  0% { text-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #0ff; }
-  50% { text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 30px #00ffff, 0 0 50px #0ff; }
-  100% { text-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #0ff; }
-}
-
+/* Footer */
 footer {
   background-color: #111;
   color: #fff;
@@ -156,8 +149,8 @@ footer {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 25px;
-  margin-bottom: 20px;
+  gap: 35px;
+  margin-bottom: 25px;
 }
 
 .footer-links a {
@@ -185,14 +178,6 @@ footer {
   width: 100%;
 }
 
-.footer-links {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 35px; /* زيادة المسافة بين الروابط */
-  margin-bottom: 25px;
-}
-
 .footer-social {
   margin-bottom: 25px;
 }
@@ -206,14 +191,6 @@ footer {
   animation: neon-pulse 2s infinite alternate;
 }
 
-/* Animation لكل أيقونة بالتأخير المختلف */
-.footer-social a:nth-child(1) { animation-delay: 0s; }
-.footer-social a:nth-child(2) { animation-delay: 0.3s; }
-.footer-social a:nth-child(3) { animation-delay: 0.6s; }
-.footer-social a:nth-child(4) { animation-delay: 0.9s; }
-.footer-social a:nth-child(5) { animation-delay: 1.2s; }
-.footer-social a:nth-child(6) { animation-delay: 1.5s; }
-
 @keyframes neon-pulse {
   0% { text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff; }
   50% { text-shadow: 0 0 10px #0ff, 0 0 20px #00ffff, 0 0 30px #0ff; }
@@ -225,11 +202,16 @@ footer {
   text-shadow: 0 0 15px #0ff, 0 0 25px #0ff, 0 0 40px #0ff;
 }
 
-
 footer p {
   font-size: 0.9rem;
   color: #aaa;
   text-shadow: 0 0 2px #0ff;
 }
- 
+
+/* Logo Animation */
+@keyframes neon-glow {
+  0% { text-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #0ff; }
+  50% { text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 30px #00ffff, 0 0 50px #0ff; }
+  100% { text-shadow: 0 0 5px #00ffff, 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #0ff; }
+}
 
